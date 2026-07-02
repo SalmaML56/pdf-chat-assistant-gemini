@@ -2,6 +2,8 @@
 
 AI-powered RAG chatbot — upload 2 PDFs and ask any question. Built with Python, Streamlit, Gemini API.
 
+🔗 **Live Demo:** [pdf-chat-assistant-gemini](https://pdf-chat-assistant-gemini-dkpymfj77ttxxhwkldjdwx.streamlit.app/)
+
 ---
 
 ## 🚀 How to Run
